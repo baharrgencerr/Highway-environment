@@ -408,4 +408,4 @@ Generate a single video showing all 3 stages side-by-side:
 python scripts/make_evolution_video.py --all --layout side-by-side
 
 # For specific environment
-python scripts/make_evolution_video.py --env-id merge-v0 --layout sequence
+python scripts/make_evolution_video.py --env-id merge-v0 --layout sequence    l
